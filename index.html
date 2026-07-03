@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lolu's Hub – Adire Ready-to-Wear Fashion | Ilorin, Kwara State</title>
+  <meta name="description" content="Lolu's Hub offers premium Adire ready-to-wear clothing in Ilorin, Kwara State. Shop bubus, 2-piece sets, gowns, and more. Order via WhatsApp today." />
+  <meta name="keywords" content="Adire clothing, Adire fashion, Ilorin fashion, Kwara State clothing, Nigerian fashion, ready-to-wear Adire, Adire bubu, Adire gown" />
+  <meta name="author" content="Lolu's Hub" />
+  <meta property="og:title" content="Lolu's Hub – Adire Ready-to-Wear Fashion" />
+  <meta property="og:description" content="Premium Adire ready-to-wear clothing handcrafted in Ilorin, Kwara State. Order yours on WhatsApp." />
+  <meta property="og:type" content="website" />
+  <link rel="canonical" href="https://lolushub.com/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --indigo:   #1E1B4B;
+      --indigo-mid: #2D2A6E;
+      --gold:     #C9A84C;
+      --gold-light: #E8C96A;
+      --cream:    #FAF7F2;
+      --cream-dark: #F0EBE0;
+      --text-dark: #111019;
+      --text-mid:  #4A4763;
+      --text-light: #8884A8;
+      --white:    #FFFFFF;
+      --radius:   12px;
+      --shadow:   0 4px 24px rgba(30,27,75,0.10);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--cream);
+      color: var(--text-dark);
+      line-height: 1.7;
+      font-size: 17px;
+    }
+
+    /* ─── NAV ─────────────────────────────────── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      background: var(--indigo);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 5%;
+      height: 68px;
+      box-shadow: 0 2px 20px rgba(30,27,75,0.25);
+    }
+
+    .nav-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--white);
+      text-decoration: none;
+      letter-spacing: 0.02em;
+    }
+
+    .nav-logo span { color: var(--gold); }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+      align-items: center;
+    }
+
+    .nav-links a {
+      color: rgba(255,255,255,0.80);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--gold); }
+
+    .nav-cta {
+      background: var(--gold);
+      color: var(--indigo) !important;
+      padding: 0.45rem 1.2rem;
+      border-radius: 50px;
+      font-weight: 600 !important;
+      transition: background 0.2s, transform 0.15s !important;
+    }
+
+    .nav-cta:hover { background: var(--gold-light) !important; transform: translateY(-1px); }
+
+    .hamburger {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--white);
+      font-size: 1.4rem;
+    }
+
+    /* ─── HERO ────────────────────────────────── */
+    .hero {
+      min-height: 100vh;
+      background: linear-gradient(135deg, var(--indigo) 0%, var(--indigo-mid) 60%, #3D3480 100%);
+      display: flex;
+      align-items: center;
+      padding: 120px 5% 80px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -80px; right: -80px;
+      width: 500px; height: 500px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(201,168,76,0.15) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -60px; left: -60px;
+      width: 380px; height: 380px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(201,168,76,0.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+      width: 100%;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      border: 1px solid rgba(201,168,76,0.35);
+      padding: 0.35rem 1rem;
+      border-radius: 50px;
+      margin-bottom: 1.4rem;
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.6rem, 5vw, 4.2rem);
+      font-weight: 900;
+      color: var(--white);
+      line-height: 1.12;
+      margin-bottom: 1.4rem;
+    }
+
+    .hero h1 em {
+      font-style: italic;
+      color: var(--gold);
+      position: relative;
+      display: inline-block;
+    }
+
+    .hero h1 em::after {
+      content: '';
+      position: absolute;
+      bottom: -4px; left: 0; right: 0;
+      height: 3px;
+      background: var(--gold);
+      border-radius: 2px;
+      opacity: 0.5;
+    }
+
+    .hero p {
+      font-size: 1.15rem;
+      color: rgba(255,255,255,0.75);
+      max-width: 460px;
+      margin-bottom: 2.2rem;
+      line-height: 1.75;
+    }
+
+    .hero-btns {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--gold);
+      color: var(--indigo);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      padding: 0.9rem 2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+      letter-spacing: 0.02em;
+    }
+
+    .btn-primary:hover {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(201,168,76,0.4);
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: transparent;
+      color: var(--white);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 1rem;
+      font-weight: 500;
+      padding: 0.9rem 2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      border: 1.5px solid rgba(255,255,255,0.35);
+      cursor: pointer;
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    /* Hero visual panel */
+    .hero-visual {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      align-items: flex-end;
+    }
+
+    .hero-card {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.12);
+      backdrop-filter: blur(8px);
+      border-radius: var(--radius);
+      padding: 1.4rem 1.8rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      width: 280px;
+    }
+
+    .hero-card-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: rgba(201,168,76,0.18);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: var(--gold);
+      font-size: 1.1rem;
+    }
+
+    .hero-card-text { color: var(--white); }
+    .hero-card-text strong { display: block; font-size: 1.1rem; font-weight: 700; }
+    .hero-card-text span { font-size: 0.82rem; opacity: 0.65; }
+
+    /* ─── SECTION SHELL ───────────────────────── */
+    section { padding: 90px 5%; }
+    .section-inner { max-width: 1100px; margin: 0 auto; }
+
+    .section-label {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.8rem;
+    }
+
+    .section-heading {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 700;
+      color: var(--indigo);
+      line-height: 1.2;
+      margin-bottom: 1rem;
+    }
+
+    .section-subhead {
+      font-size: 1.05rem;
+      color: var(--text-mid);
+      max-width: 560px;
+      line-height: 1.7;
+    }
+
+    /* ─── SERVICES ────────────────────────────── */
+    .services { background: var(--white); }
+
+    .services-header { margin-bottom: 3.5rem; }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+    }
+
+    .service-card {
+      background: var(--cream);
+      border: 1px solid var(--cream-dark);
+      border-radius: var(--radius);
+      padding: 2.4rem 2rem;
+      position: relative;
+      overflow: hidden;
+      transition: box-shadow 0.25s, transform 0.2s;
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--indigo), var(--gold));
+      border-radius: var(--radius) var(--radius) 0 0;
+    }
+
+    .service-card:hover {
+      box-shadow: var(--shadow);
+      transform: translateY(-4px);
+    }
+
+    .service-icon {
+      width: 56px;
+      height: 56px;
+      background: var(--indigo);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold);
+      font-size: 1.3rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .service-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--indigo);
+      margin-bottom: 0.7rem;
+    }
+
+    .service-card p {
+      color: var(--text-mid);
+      font-size: 0.97rem;
+      line-height: 1.7;
+    }
+
+    /* ─── WHY US ──────────────────────────────── */
+    .why { background: var(--cream); }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+      margin-top: 3rem;
+    }
+
+    .why-list { display: flex; flex-direction: column; gap: 1.6rem; }
+
+    .why-item {
+      display: flex;
+      gap: 1.2rem;
+      align-items: flex-start;
+    }
+
+    .why-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.4rem;
+      font-weight: 900;
+      color: var(--gold);
+      line-height: 1;
+      min-width: 44px;
+    }
+
+    .why-content h4 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--indigo);
+      margin-bottom: 0.3rem;
+    }
+
+    .why-content p { color: var(--text-mid); font-size: 0.95rem; }
+
+    .why-visual {
+      background: var(--indigo);
+      border-radius: 20px;
+      padding: 3rem 2.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .why-stat {
+      text-align: center;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .why-stat:last-child { border-bottom: none; padding-bottom: 0; }
+
+    .why-stat-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.6rem;
+      font-weight: 900;
+      color: var(--gold);
+      line-height: 1;
+    }
+
+    .why-stat-label {
+      font-size: 0.88rem;
+      color: rgba(255,255,255,0.6);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-top: 0.3rem;
+    }
+
+    /* ─── TESTIMONIALS ────────────────────────── */
+    .testimonials { background: var(--indigo); }
+
+    .testimonials .section-heading { color: var(--white); }
+    .testimonials .section-subhead { color: rgba(255,255,255,0.65); }
+
+    .testi-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.8rem;
+      margin-top: 3.5rem;
+    }
+
+    .testi-card {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.10);
+      border-radius: var(--radius);
+      padding: 2rem;
+      position: relative;
+    }
+
+    .testi-quote-icon {
+      color: var(--gold);
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+      opacity: 0.6;
+    }
+
+    .testi-card p {
+      color: rgba(255,255,255,0.82);
+      font-size: 0.97rem;
+      line-height: 1.75;
+      margin-bottom: 1.5rem;
+      font-style: italic;
+    }
+
+    .testi-author {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+    }
+
+    .testi-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--indigo);
+      font-weight: 700;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+
+    .testi-name {
+      font-weight: 600;
+      color: var(--white);
+      font-size: 0.92rem;
+    }
+
+    .testi-loc {
+      font-size: 0.78rem;
+      color: rgba(255,255,255,0.45);
+      letter-spacing: 0.06em;
+    }
+
+    .testi-stars {
+      color: var(--gold);
+      font-size: 0.85rem;
+      margin-top: 0.2rem;
+    }
+
+    /* ─── CTA STRIP ───────────────────────────── */
+    .cta-strip {
+      background: linear-gradient(90deg, var(--gold) 0%, var(--gold-light) 100%);
+      padding: 60px 5%;
+      text-align: center;
+    }
+
+    .cta-strip h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+      font-weight: 900;
+      color: var(--indigo);
+      margin-bottom: 0.6rem;
+    }
+
+    .cta-strip p {
+      font-size: 1.05rem;
+      color: rgba(30,27,75,0.72);
+      margin-bottom: 2rem;
+    }
+
+    .btn-dark {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      background: var(--indigo);
+      color: var(--white);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      padding: 1rem 2.4rem;
+      border-radius: 50px;
+      text-decoration: none;
+      transition: background 0.2s, transform 0.15s;
+    }
+
+    .btn-dark:hover {
+      background: var(--indigo-mid);
+      transform: translateY(-2px);
+    }
+
+    /* ─── FOOTER ──────────────────────────────── */
+    footer {
+      background: #0E0C2A;
+      padding: 60px 5% 36px;
+      color: rgba(255,255,255,0.55);
+    }
+
+    .footer-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 3rem;
+      margin-bottom: 3rem;
+    }
+
+    .footer-brand p {
+      margin-top: 0.8rem;
+      font-size: 0.92rem;
+      line-height: 1.65;
+      max-width: 300px;
+    }
+
+    .footer-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--white);
+    }
+
+    .footer-logo span { color: var(--gold); }
+
+    .footer-col h4 {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1.2rem;
+    }
+
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 0.7rem; }
+
+    .footer-col a {
+      color: rgba(255,255,255,0.55);
+      text-decoration: none;
+      font-size: 0.93rem;
+      transition: color 0.2s;
+    }
+
+    .footer-col a:hover { color: var(--gold); }
+
+    .footer-bottom {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding-top: 1.8rem;
+      border-top: 1px solid rgba(255,255,255,0.07);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.82rem;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    /* ─── WHATSAPP FLOAT ──────────────────────── */
+    .wa-float {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      z-index: 200;
+      background: #25D366;
+      color: var(--white);
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.55rem;
+      text-decoration: none;
+      box-shadow: 0 4px 20px rgba(37,211,102,0.45);
+      transition: transform 0.2s, box-shadow 0.2s;
+      animation: wapulse 2.5s ease-in-out infinite;
+    }
+
+    .wa-float:hover {
+      transform: scale(1.1);
+      box-shadow: 0 6px 28px rgba(37,211,102,0.6);
+      animation: none;
+    }
+
+    @keyframes wapulse {
+      0%, 100% { box-shadow: 0 4px 20px rgba(37,211,102,0.45); }
+      50%       { box-shadow: 0 4px 36px rgba(37,211,102,0.75); }
+    }
+
+    /* ─── MOBILE NAV ──────────────────────────── */
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 68px; left: 0; right: 0;
+      background: var(--indigo);
+      padding: 1.5rem 5%;
+      z-index: 99;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .mobile-menu.open { display: flex; flex-direction: column; gap: 1rem; }
+    .mobile-menu a {
+      color: rgba(255,255,255,0.8);
+      text-decoration: none;
+      font-size: 1.05rem;
+      font-weight: 500;
+      padding: 0.5rem 0;
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+    }
+    .mobile-menu a:last-child { border-bottom: none; }
+
+    /* ─── RESPONSIVE ──────────────────────────── */
+    @media (max-width: 900px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 3rem; }
+      .hero-visual { align-items: flex-start; flex-direction: row; flex-wrap: wrap; }
+      .hero-card { width: auto; flex: 1 1 200px; }
+      .services-grid { grid-template-columns: 1fr; }
+      .why-grid { grid-template-columns: 1fr; }
+      .testi-grid { grid-template-columns: 1fr 1fr; }
+      .footer-inner { grid-template-columns: 1fr 1fr; }
+      .footer-brand { grid-column: 1 / -1; }
+    }
+
+    @media (max-width: 600px) {
+      nav { padding: 0 4%; }
+      .nav-links { display: none; }
+      .hamburger { display: block; }
+      section { padding: 70px 4%; }
+      .testi-grid { grid-template-columns: 1fr; }
+      .footer-inner { grid-template-columns: 1fr; }
+      .hero h1 { font-size: 2.3rem; }
+      .hero-card { min-width: 100%; }
+      .hero-visual { flex-direction: column; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── NAVIGATION ─────────────────────────────────── -->
+<nav role="navigation" aria-label="Main navigation">
+  <a href="index.html" class="nav-logo" aria-label="Lolu's Hub home">Lolu's<span>Hub</span></a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="products.html">Collection</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="https://wa.me/2348141825833?text=Hello%20Lolu%2C%20I%20saw%20your%20website%20and%20I%20want%20to%20order%20A%20Dress.%20Please%20confirm%20the%20price%20and%20delivery%20time." target="_blank" rel="noopener noreferrer" class="nav-cta">Order Now</a></li>
+  </ul>
+  <button class="hamburger" id="hamburgerBtn" aria-label="Open mobile menu" aria-expanded="false">
+    <i class="fa-solid fa-bars"></i>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu" role="navigation" aria-label="Mobile navigation">
+  <a href="#services">Services</a>
+  <a href="products.html">Shop Collection</a>
+  <a href="#testimonials">Customer Reviews</a>
+  <a href="https://wa.me/2348141825833?text=Hello%20Lolu%2C%20I%20saw%20your%20website%20and%20I%20want%20to%20order%20A%20Dress.%20Please%20confirm%20the%20price%20and%20delivery%20time." target="_blank" rel="noopener noreferrer">Order on WhatsApp</a>
+</div>
+
+<!-- ── HERO ───────────────────────────────────────── -->
+<header class="hero" role="banner">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <span class="hero-eyebrow">
+        <i class="fa-solid fa-location-dot"></i>&nbsp; Ilorin, Kwara State
+      </span>
+      <h1>
+        Wear the Art of<br />
+        <em>Adire</em> Every Day
+      </h1>
+      <p>
+        Lolu's Hub crafts premium Adire ready-to-wear pieces — bubus, gowns, 2-piece sets and more — made for women who carry culture with confidence.
+      </p>
+      <div class="hero-btns">
+        <a
+          href="https://wa.me/2348141825833?text=Hello%20Lolu%2C%20I%20saw%20your%20website%20and%20I%20want%20to%20order%20A%20Dress.%20Please%20confirm%20the%20price%20and%20delivery%20time."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-primary"
+          aria-label="Order a dress on WhatsApp"
+        >
+          <i class="fa-brands fa-whatsapp"></i>
+          Order a Dress
+        </a>
+        <a href="products.html" class="btn-outline" aria-label="Browse the Lolu's Hub collection">
+          <i class="fa-solid fa-arrow-right"></i>
+          View Collection
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="hero-card">
+        <div class="hero-card-icon"><i class="fa-solid fa-scissors"></i></div>
+        <div class="hero-card-text">
+          <strong>Handcrafted</strong>
+          <span>Every piece made with care</span>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-icon"><i class="fa-solid fa-truck-fast"></i></div>
+        <div class="hero-card-text">
+          <strong>Fast Delivery</strong>
+          <span>Nationwide shipping available</span>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-icon"><i class="fa-solid fa-star"></i></div>
+        <div class="hero-card-text">
+          <strong>5-Star Quality</strong>
+          <span>Trusted by 500+ customers</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ── SERVICES ───────────────────────────────────── -->
+<section class="services" id="services" aria-labelledby="services-heading">
+  <div class="section-inner">
+    <div class="services-header">
+      <span class="section-label">What We Offer</span>
+      <h2 class="section-heading" id="services-heading">Three Pillars of<br />the Lolu's Hub Experience</h2>
+      <p class="section-subhead">From ready-to-wear pieces to custom orders, we bring authentic Adire fashion directly to you.</p>
+    </div>
+    <div class="services-grid">
+      <article class="service-card">
+        <div class="service-icon" aria-hidden="true"><i class="fa-solid fa-shirt"></i></div>
+        <h3>Ready-to-Wear Collection</h3>
+        <p>Shop our curated range of Adire bubus, gowns, 2-piece sets, palazzo trousers, and more — each piece dyed and finished to a high standard, ready to wear from the moment it arrives.</p>
+      </article>
+      <article class="service-card">
+        <div class="service-icon" aria-hidden="true"><i class="fa-solid fa-pencil-ruler"></i></div>
+        <h3>Custom & Made-to-Order</h3>
+        <p>Have something specific in mind? We take custom orders tailored to your style, measurements, and preferred Adire patterns. Simply message us on WhatsApp to get started.</p>
+      </article>
+      <article class="service-card">
+        <div class="service-icon" aria-hidden="true"><i class="fa-solid fa-box-open"></i></div>
+        <h3>Nationwide Delivery</h3>
+        <p>Based in Ilorin, Kwara State, we deliver to customers across Nigeria. Your Adire outfit is carefully packaged and shipped safely to your doorstep — wherever you are.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ── WHY CHOOSE US ───────────────────────────────── -->
+<section class="why" aria-labelledby="why-heading">
+  <div class="section-inner">
+    <span class="section-label">Our Difference</span>
+    <h2 class="section-heading" id="why-heading">Why Customers Choose<br />Lolu's Hub</h2>
+    <div class="why-grid">
+      <div class="why-list">
+        <div class="why-item">
+          <div class="why-num" aria-hidden="true">01</div>
+          <div class="why-content">
+            <h4>Authentic Adire Artistry</h4>
+            <p>Every piece honours the tradition of Nigerian Adire dyeing, blending heritage patterns with wearable, modern silhouettes.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-num" aria-hidden="true">02</div>
+          <div class="why-content">
+            <h4>Quality You Can Feel</h4>
+            <p>We source premium fabrics and use careful finishing techniques so your garment retains its colour, shape, and beauty wash after wash.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-num" aria-hidden="true">03</div>
+          <div class="why-content">
+            <h4>Simple WhatsApp Ordering</h4>
+            <p>No complicated checkout. Browse, pick your style, and place your order in minutes via WhatsApp — friendly, fast, and personal.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="why-visual" aria-label="Key statistics about Lolu's Hub">
+        <div class="why-stat">
+          <div class="why-stat-num">500+</div>
+          <div class="why-stat-label">Happy Customers</div>
+        </div>
+        <div class="why-stat">
+          <div class="why-stat-num">15+</div>
+          <div class="why-stat-label">Unique Styles</div>
+        </div>
+        <div class="why-stat">
+          <div class="why-stat-num">100%</div>
+          <div class="why-stat-label">Authentic Adire</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TESTIMONIALS ───────────────────────────────── -->
+<section class="testimonials" id="testimonials" aria-labelledby="testi-heading">
+  <div class="section-inner">
+    <span class="section-label">Customer Reviews</span>
+    <h2 class="section-heading" id="testi-heading">What Our Customers Say</h2>
+    <p class="section-subhead">Real experiences from women who wear Lolu's Hub with pride.</p>
+    <div class="testi-grid">
+
+      <article class="testi-card">
+        <div class="testi-quote-icon" aria-hidden="true"><i class="fa-solid fa-quote-left"></i></div>
+        <p>I ordered the Long Aso-oke Bubu for an event and I got so many compliments. The fabric quality is exceptional and delivery was faster than I expected.</p>
+        <div class="testi-author">
+          <div class="testi-avatar" aria-hidden="true">A</div>
+          <div>
+            <div class="testi-name">Aisha M.</div>
+            <div class="testi-loc">Ilorin, Kwara State</div>
+            <div class="testi-stars" aria-label="5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="testi-card">
+        <div class="testi-quote-icon" aria-hidden="true"><i class="fa-solid fa-quote-left"></i></div>
+        <p>Lolu is very professional. She helped me choose the right style for my body type through WhatsApp. My Kemi 2pcs set arrived beautifully packaged. Highly recommend!</p>
+        <div class="testi-author">
+          <div class="testi-avatar" aria-hidden="true">F</div>
+          <div>
+            <div class="testi-name">Fatima O.</div>
+            <div class="testi-loc">Abuja, FCT</div>
+            <div class="testi-stars" aria-label="5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="testi-card">
+        <div class="testi-quote-icon" aria-hidden="true"><i class="fa-solid fa-quote-left"></i></div>
+        <p>I have been buying from Lolu's Hub for over a year. Every piece is authentic, beautiful, and true to size. The Off-Shoulder Bubu is my absolute favourite.</p>
+        <div class="testi-author">
+          <div class="testi-avatar" aria-hidden="true">B</div>
+          <div>
+            <div class="testi-name">Blessing N.</div>
+            <div class="testi-loc">Lagos, Lagos State</div>
+            <div class="testi-stars" aria-label="5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA STRIP ──────────────────────────────────── -->
+<section class="cta-strip" aria-labelledby="cta-heading">
+  <div class="section-inner" style="text-align:center; max-width:680px;">
+    <h2 id="cta-heading">Ready to Wear Something Beautiful?</h2>
+    <p>Browse our full collection and place your order in minutes via WhatsApp. We are happy to help you find your perfect Adire style.</p>
+    <a
+      href="https://wa.me/2348141825833?text=Hello%20Lolu%2C%20I%20saw%20your%20website%20and%20I%20want%20to%20order%20A%20Dress.%20Please%20confirm%20the%20price%20and%20delivery%20time."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="btn-dark"
+      aria-label="Order a dress on WhatsApp"
+    >
+      <i class="fa-brands fa-whatsapp"></i>
+      Order a Dress on WhatsApp
+    </a>
+  </div>
+</section>
+
+<!-- ── FOOTER ─────────────────────────────────────── -->
+<footer role="contentinfo">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="footer-logo">Lolu's<span>Hub</span></div>
+      <p>Premium Adire ready-to-wear clothing handcrafted in Ilorin, Kwara State. We celebrate Nigerian heritage through fashion.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="products.html">Shop Collection</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="https://wa.me/2348141825833" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> 08141825833</a></li>
+        <li><a href="#"><i class="fa-solid fa-location-dot"></i> Ilorin, Kwara State</a></li>
+        <li><a href="#"><i class="fa-solid fa-clock"></i> Mon – Sat, 9am – 7pm</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2026 Lolu's Hub. All rights reserved.</span>
+    <span>Made with <i class="fa-solid fa-heart" style="color:var(--gold);"></i> in Ilorin, Nigeria</span>
+  </div>
+</footer>
+
+<!-- ── WHATSAPP FLOAT ──────────────────────────────── -->
+<a
+  href="https://wa.me/2348141825833?text=Hello%20Lolu%2C%20I%20saw%20your%20website%20and%20I%20want%20to%20order%20A%20Dress.%20Please%20confirm%20the%20price%20and%20delivery%20time."
+  class="wa-float"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Chat with Lolu's Hub on WhatsApp to order"
+>
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<script>
+  const btn = document.getElementById('hamburgerBtn');
+  const menu = document.getElementById('mobileMenu');
+  btn.addEventListener('click', () => {
+    const isOpen = menu.classList.toggle('open');
+    btn.setAttribute('aria-expanded', isOpen);
+    btn.innerHTML = isOpen
+      ? '<i class="fa-solid fa-xmark"></i>'
+      : '<i class="fa-solid fa-bars"></i>';
+  });
+  // Close menu when a link is clicked
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    menu.classList.remove('open');
+    btn.setAttribute('aria-expanded', false);
+    btn.innerHTML = '<i class="fa-solid fa-bars"></i>';
+  }));
+</script>
+</body>
+</html>
